@@ -1,0 +1,132 @@
+/* styles.css */
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.header-section {
+  background-color: #007bff;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.about-section {
+  padding: 50px;
+  background-color: #f8f9fa;
+}
+
+.about-subsection {
+  margin-bottom: 40px;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-gap: 20px;
+}
+
+.about-info {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.about-info h3 {
+  color: #007bff;
+}
+
+.picture-info-section {
+  background-image: linear-gradient(to bottom right, #007bff, #00bfff);
+  color: #fff;
+  padding: 50px;
+}
+
+.picture-info {
+  display: flex;
+  align-items: center;
+}
+
+.picture {
+  width: 200px;
+  height: 200px;
+  background-color: #fff;
+  border-radius: 50%;
+  margin-right: 40px;
+}
+
+.info {
+  flex: 1;
+}
+
+.info h2 {
+  margin-bottom: 20px;
+}
+
+.info p {
+  line-height: 1.6;
+}
+
+nav {
+    background: rgba(51, 51, 51, 0.7); /* semi-transparent background */
+    color: #fff;
+    padding: 50px 0; /* Adjust padding */
+    position: fixed;
+    top: 0;
+    left: -250px; /* initially hide the navigation */
+    width: 250px;
+    height: 100%;
+    transition: left 0.3s ease;
+    z-index: 1000;
+  }
+
+  nav.active {
+    left: 0;
+  }
+
+  nav ul {
+    list-style-type: none;
+    text-align: left;
+    padding-left: 20px;
+    margin-top: 30px; /* Adjust margin */
+  }
+
+  nav ul li {
+    margin: 15px 0;
+  }
+
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+  }
+
+  nav ul li a:hover {
+    color: #ffd700;
+  }
+
+  /* Hamburger menu button */
+  .menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    cursor: pointer;
+    z-index: 1500;
+  }
+
+  .menu-btn span {
+    display: block;
+    width: 30px;
+    height: 4px;
+    background-color: #fff;
+    margin-bottom: 5px;
+  }
+
+  .menu-btn span:last-child {
+    margin-bottom: 0;
+  }
+

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Website</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family:Georgia, 'Times New Roman', Times, serif;
+      background-image: url('https://t3.ftcdn.net/jpg/02/64/45/14/360_F_264451404_s4Dhf0mQZdg1N4Gx9RrwfnIIjBiZQ459.jpg'); /* Background image */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .sliding-heading span {
+      display: inline-block;
+      animation: slide 8s linear infinite; /* Adjust the duration as needed */
+    }
+
+    /* Keyframes for sliding animation */
+    @keyframes slide {
+      0% {
+        transform: translateX(100%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    .sliding-heading {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 48px;
+      white-space: nowrap; /* Prevent line breaks */
+      overflow: hidden; /* Hide overflow text */
+    }
+
+    /* Navigation bar styles */
+    nav {
+      background: rgba(51, 51, 51, 0.7); /* semi-transparent background */
+      color: #fff;
+      padding: 50px 0; /* Adjust padding */
+      position: fixed;
+      top: 0;
+      left: -250px; /* initially hide the navigation */
+      width: 250px;
+      height: 100%;
+      transition: left 0.3s ease;
+      z-index: 1000;
+    }
+
+    nav.active {
+      left: 0;
+    }
+
+    nav ul {
+      list-style-type: none;
+      text-align: left;
+      padding-left: 20px;
+      margin-top: 30px; /* Adjust margin */
+    }
+
+    nav ul li {
+      margin: 15px 0;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    /* Hamburger menu button */
+    .menu-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      cursor: pointer;
+      z-index: 1500;
+    }
+
+    .menu-btn span {
+      display: block;
+      width: 30px;
+      height: 4px;
+      background-color: #fff;
+      margin-bottom: 5px;
+    }
+
+    .menu-btn span:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Main content area */
+    .container {
+      max-width: 960px;
+      margin: 100px auto;
+      text-align: center;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .quiz-image {
+      width: 100%;
+      max-width: 600px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Slideshow container */
+    .slideshow-container {
+      position: relative;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
+    /* Slides */
+    .mySlides {
+      display: none;
+    }
+
+    /* Next and previous buttons */
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      width: auto;
+      padding: 16px;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+      transition: 0.6s ease;
+      border-radius: 0 3px 3px 0;
+    }
+
+    /* Position the "next button" to the right */
+    .next {
+      right: 0;
+      bottom: 0; /* Position at the bottom */
+      border-radius: 0;
+    }
+
+    /* Position the "previous button" to the left */
+    .prev {
+      left: 0;
+      bottom: 0; /* Position at the bottom */
+      border-radius: 3px 0 0 3px;
+    }
+
+    /* On hover, add a black background color with a little bit see-through */
+    .prev:hover, .next:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+  </style>
+</head>
+<div>
+  <nav>
+    <ul>
+      <li><a href="pbl_home.html">Home</a></li>
+      <li><a href="about_us.html">About Us</a></li>
+      <li><a href="contact_us.html">Contact Us</a></li>
+      <li><a href="try.html">Quizzes</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Leaderboard</a></li>
+    </ul>
+  </nav>
+  <div class="menu-btn" onclick="toggleNav()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="container">
+    <div class="sliding-heading">
+    <span><img src="https://cdn3.iconfinder.com/data/icons/emoji-81/48/6-1024.png" style="width:10%">  Welcome to TriviaSpot  <img src="https://creazilla-store.fra1.digitaloceanspaces.com/cliparts/60280/smart-face-clipart-md.png" style="width:10%"></span>
+  
+    <div class="slideshow-container">
+      <div class="mySlides fade">
+        <img src="https://wallpaperaccess.com/full/2384093.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="https://wallpaperaccess.com/full/5673775.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="https://scienceoxford.com/wp-content/uploads/2019/05/shutterstock_683752810.jpg" style="width:100%">
+      </div>
+
+      <!-- Next and previous buttons -->
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <p>Test your knowledge with our exciting quizzes!</p>
+    <p>Choose from a variety of categories and compete for the top spot on the leaderboard.</p>
+  </div>
+  </div>
+  
+  <script>
+    var slideIndex = 1;
+    showSlides(slideIndex);
+
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+    }
+
+    function currentSlide(n) {
+      showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+      var i;
+      var slides = document.getElementsByClassName("mySlides");
+      if (n > slides.length) {slideIndex = 1}    
+      if (n < 1) {slideIndex = slides.length}
+      for (i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";  
+      }
+      slides[slideIndex-1].style.display = "block";  
+    }
+
+    function toggleNav() {
+      var nav = document.querySelector('nav');
+      nav.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

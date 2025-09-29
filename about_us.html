@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about_us.css">
+</head>
+<body>
+    <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="about_us.html">About Us</a></li>
+          <li><a href="contact_us.html">Contact Us</a></li>
+          <li><a href="#">Quizzes</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Leaderboard</a></li>
+        </ul>
+      </nav>
+      <div class="menu-btn" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+  <!-- Header Section -->
+  <header class="header-section">
+    <h1>TriviaSpot</h1>
+  </header>
+
+  <!-- About Us Section -->
+  <section class="about-section">
+    <div class="about-subsection">
+      <h2>About Us</h2>
+      <div class="about-content">
+        <div class="about-info">
+          <h3>Introduction</h3>
+          <p>Welcome to our quiz website : <b>TriviaSpot</b> ! We are a team of passionate individuals dedicated to creating fun and engaging quizzes for everyone.</p>
+        </div>
+        <div class="about-info">
+          <h3>Inspiration</h3>
+          <p>Our inspiration comes from the joy of learning and sharing knowledge. We believe that quizzes are a great way to learn new things while having fun.</p>
+        </div>
+        <div class="about-info">
+          <h3>Skills and Expertise</h3>
+          <p>Our team consists of experts in various fields including web development, design, content creation, and more. We leverage our skills to create high-quality quizzes for our users.</p>
+        </div>
+        <div class="about-info">
+          <h3>Future Plans</h3>
+          <p>Our future plans include expanding our quiz collection, adding new features to enhance user experience, and collaborating with educators to create educational quizzes.</p>
+        </div>
+        <div class="about-info">
+          <h3>Gratitude</h3>
+          <p>We are grateful for the support of our users who motivate us to continue improving and expanding our website. Thank you for being a part of our journey!</p>
+        </div>
+        <div class="about-info">
+          <h3>Contact Information</h3>
+          <p>If you have any questions, suggestions, or feedback, please feel free to contact us:</p>
+          <p>Email: contact@quizwebsite.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Picture and Information Section -->
+  <section class="picture-info-section">
+    <div class="picture-info">
+      <div class="picture">
+        <!-- Add your picture here -->
+      </div>
+      <div class="info">
+        <!-- Add your information here -->
+        <h2>Your Name</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed quis tortor vitae massa imperdiet dignissim. Quisque volutpat, odio at rhoncus ultricies, massa orci dictum ante, non bibendum orci sapien nec ligula. Nullam ut eros vel ante hendrerit luctus.</p>
+      </div>
+    </div>
+  </section>
+  <script>
+    function toggleNav() {
+      var nav = document.querySelector('nav');
+      nav.classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>

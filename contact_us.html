@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Website - Contact Us</title>
+
+  <link rel="stylesheet" href="contact_us.css">
+</head>
+<body>
+    <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="about_us.html">About Us</a></li>
+          <li><a href="contact_us.html">Contact Us</a></li>
+          <li><a href="#">Quizzes</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Leaderboard</a></li>
+        </ul>
+      </nav>
+      <div class="menu-btn" onclick="toggleNav()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    
+    <!-- Contact Form -->
+    <form class="contact-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+
+    <!-- Email Address -->
+    <p>Email: nikhil8@gmail.com</p>
+    
+    <!-- Social Media Links -->
+    <div class="social-media-links">
+      <a href="#" class="fa fa-facebook"></a>
+      <a href="#" class="fa fa-twitter"></a>
+      <a href="#" class="fa fa-instagram"></a>
+    </div>
+    
+    <!-- FAQs -->
+    <div class="faqs">
+      <h3>FAQs</h3>
+      <p>Q: How can I take a quiz?</p>
+      <p>A: You can take a quiz by navigating to the quiz section and selecting the quiz you want to take.</p>
+      <p>Q: Can I create my own quiz?</p>
+      <p>A: Currently, we do not have that feature available. However, it may be added in the future.</p>
+    </div>
+
+    <!-- Confirmation Message -->
+    <div class="confirmation-message">
+      <p>Thank you for contacting us! We will get back to you as soon as possible.</p>
+    </div>
+  </section>
+
+  <script>
+    function toggleNav() {
+      var nav = document.querySelector('nav');
+      nav.classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
